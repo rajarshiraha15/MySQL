@@ -2,7 +2,7 @@
 
 Welcome to my **MySQL Learning & Practice Repository**!
 
-This repository contains my SQL notes, practice queries, code examples, and mini-projects as I learn MySQL from basic to advanced concepts.
+This repository contains my SQL notes, practice queries and code examples as I learn MySQL from basic to advanced concepts.
 
 ## 🎯 Goal
 
