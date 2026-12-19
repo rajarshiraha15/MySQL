@@ -4,13 +4,19 @@ SQL and MySQL are not the same thing. They are related, but their purposes are d
 
 ## What is the Difference?
 
-| SQL | MySQL |
-|---|---|
-| SQL is a query language. | MySQL is a database management system. |
-| SQL stands for Structured Query Language. | MySQL is the name of a database software. |
-| It is used to communicate with databases. | It is used to store and manage data. |
-| It contains commands like SELECT, INSERT and UPDATE. | It uses SQL commands to work with data. |
+1. SQL :
 
+- SQL is a query language.
+- SQL stands for Structured Query Language.
+- It is used to communicate with databases.
+- It contains commands like SELECT, INSERT and UPDATE.
+
+2. MySQL :
+
+- MySQL is a database management system.
+- MySQL is the name of a database software.
+- It is used to store and manage data.
+- It uses SQL commands to work with data.
 
 ## In Simple Words
 
