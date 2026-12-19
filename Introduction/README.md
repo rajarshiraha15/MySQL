@@ -10,7 +10,6 @@ This folder contains my introductory notes and practical examples while learning
 4. SQL vs MySQL
 5. Types of Databases
 6. Relational Database
-7. Basic SQL Examples
 
 ## Learning Objectives
 
