@@ -19,9 +19,3 @@ This folder contains my introductory notes and practical examples while learning
 - Understand MySQL and its features.
 - Learn the basic concepts of relational databases.
 - Practice basic SQL commands.
-
-## Practical Examples
-
-I will practice basic SQL commands using MySQL Workbench.
-
-**Learning | Practicing | Improving**
